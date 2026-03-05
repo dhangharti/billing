@@ -1,0 +1,8 @@
+{
+  "name": "Nepal Ledger AI",
+  "description": "AI-powered accounting suite for Nepalese businesses with automated bill entry, inventory management, and CA-certified financial advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
